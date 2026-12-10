@@ -20,4 +20,5 @@ title = "Finn"
   bio = "Building distributed systems where accuracy and auditability matter, and AI agents that are safe to run."
   links = [
     { github = "https://github.com/humyna" },
+    { x-twitter = "https://x.com/RealHumyna" },
   ]
