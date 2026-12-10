@@ -1,0 +1,31 @@
+{{- /*
+  Profile card for the About page: avatar + short icon lines.
+  Usage:
+    {{< profile-card location="Singapore" role="..." focus="..." status="..." >}}
+  The avatar comes from params.author.image (assets/img/avatar.png).
+*/ -}}
+{{- $author := .Site.Params.Author -}}
+{{- $src := $author.image | default "img/avatar.png" -}}
+{{- $lines := slice
+    (dict "icon" "location-dot" "text" (.Get "location"))
+    (dict "icon" "code" "text" (.Get "role"))
+    (dict "icon" "lightbulb" "text" (.Get "focus"))
+    (dict "icon" "star" "text" (.Get "status")) -}}
+<div class="not-prose" style="display:flex;flex-wrap:wrap;align-items:center;gap:1.5rem;margin:1.5rem 0 2rem 0;">
+  {{- with resources.Get $src }}
+    {{- $img := .Fill "288x288 Center" }}
+    <img src="{{ $img.RelPermalink }}" alt="{{ $author.name }}" width="144" height="144"
+         style="width:144px;height:144px;border-radius:9999px;object-fit:cover;flex:none;margin:0;" />
+  {{- end }}
+  <ul style="list-style:none;margin:0;padding:0;">
+    {{- range $lines }}
+      {{- $icon := .icon }}
+      {{- with .text }}
+      <li style="display:flex;align-items:center;gap:0.6rem;margin:0.35rem 0;">
+        <span style="display:inline-flex;width:1.1rem;height:1.1rem;opacity:0.8;">{{ partial "icon.html" $icon }}</span>
+        <span>{{ . }}</span>
+      </li>
+      {{- end }}
+    {{- end }}
+  </ul>
+</div>
