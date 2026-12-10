@@ -1,6 +1,6 @@
 ---
 title: "JD2CV"
-summary: "按岗位描述定制简历的网页应用。由我的 agent 工厂五天做出来，我负责架构和评审。"
+summary: "按岗位描述定制简历的网页应用。由我的 agent 工厂五天做出来，我负责方案设计和评审。"
 weight: 10
 tags: ["React", "AI Agents", "Product"]
 showDate: false

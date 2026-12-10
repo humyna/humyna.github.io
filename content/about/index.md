@@ -1,6 +1,6 @@
 ---
 title: "About me"
-description: "About Finn: backend architect and tech lead building finance-grade backend systems and AI agent engineering."
+description: "About Finn: senior backend engineer working on FinTech systems and AI agent engineering."
 showDate: false
 showReadingTime: false
 showWordCount: false
@@ -11,15 +11,13 @@ showPagination: false
 showComments: false
 ---
 
-{{< profile-card location="Singapore" role="Backend architect & tech lead" focus="FinTech systems · AI agent engineering" status="Open to new roles" >}}
+{{< profile-card location="Singapore" role="Senior backend engineer" focus="FinTech systems · AI agent engineering" status="Open to new roles" >}}
 
-I'm Finn, a backend architect and tech lead. I care about two things in a system: that it gets the numbers right, and that when something goes wrong you can find out exactly why.
+I'm Finn, a senior backend engineer. Most of my work has been on financial systems: fund matching, payments, commission calculation, and the access control and audit trails around them. In those systems the numbers can't be wrong, and when something does go wrong you have to be able to trace why, so I get validation, reconciliation and audit records right first.
 
-Most of what I've built had very little room for error. In fund matching, payments and commission calculations, a wrong number is real money lost, and access control and end-to-end audit trails decide whether auditors and regulators sign off. I now bring that discipline to two kinds of work: reliable backend systems, and AI applications that actually make it to production.
+Lately I've been writing code with AI agents. A few agents split the planning, coding, testing and review, and I make the technical calls. A change merges only after it passes the automatic checks I set up; anything that doesn't pass waits for me to review it. Over six days they made [666 runs]({{< relref "/projects/agent-factory" >}}) across 46 tasks, 451 of which passed, and I used the same setup to build [JD2CV]({{< relref "/projects/jd2cv" >}}), a resume-tailoring web app, in five days. Most of my effort goes into the rules around them: isolated runtimes, audit logs, spending caps, and notes on what failed.
 
-Lately most of my time goes into engineering with AI agents, getting them to do real software work without lowering the bar. I run a small team of agents that plan, write code, test and review. I make the architecture calls. Every change has to pass the checks I set, and anything outside them waits for my approval before it merges. Over six days they made [666 runs]({{< relref "/projects/agent-factory" >}}) across 46 tasks, 451 of which passed, and I used them to ship [JD2CV]({{< relref "/projects/jd2cv" >}}), a resume-tailoring web app, in five days. Most of my effort goes into the infrastructure that keeps them in line: isolated runtimes, audit logs, hard spending limits, and an honest record of every failure.
-
-Before this I was a backend tech lead at a FinTech company, leading teams that delivered core systems for wealth management, lending and fund matching:
+Before this I was a senior backend engineer and tech lead at a FinTech company, leading teams of 5 to 10 that delivered core systems for wealth management, lending and fund matching:
 
 - **Fund matching and architecture evolution.** I built the fund-matching engine from scratch. It has matched more than RMB 90 billion and cut matching from a day to seconds with zero misallocated funds. While releases kept shipping, I led the move of the core database from Oracle to sharded MySQL, switching over 35 dependent systems with no data lost, and took the architecture from a monolith to Dubbo to Spring Cloud.
 - **Where engineering meets compliance.** The central access-control service I built let 6 back-office systems pass SOX 404 and China's MLPS Level 3 audits. When we rebuilt the commission engine for more than 1,000 financial advisors, old and new ran side by side for 3 full cycles, and we switched only after every difference was explained. Before a major live-streamed company launch, I led end-to-end tuning that more than doubled throughput and cut peak CPU from 70% to under 5%.
