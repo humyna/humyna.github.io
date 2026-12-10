@@ -32,4 +32,4 @@ My target was for at least half of eligible changes to merge without me. My 7-da
 
 ## Why a compliance role
 
-Twelve years in FinTech taught me that "who changed what, and was it allowed?" is a first-class requirement, not an afterthought. So one agent's only job is to ask that question.
+Working in FinTech taught me that "who changed what, and was it allowed?" is a first-class requirement, not an afterthought. So one agent's only job is to ask that question.

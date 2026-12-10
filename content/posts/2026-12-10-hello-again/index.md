@@ -11,7 +11,7 @@ This blog started in 2014 and went quiet in 2019. I've rebuilt it from scratch, 
 Here's what you'll find:
 
 - **AI agents in practice.** Running multi-agent workflows on real code, with real numbers, including what didn't work.
-- **Backend architecture.** Lessons from 12+ years of FinTech systems, where accuracy and auditability are non-negotiable.
+- **Backend architecture.** Lessons from FinTech systems, where accuracy and auditability are non-negotiable.
 - **Engineering practice.** The guardrails, reviews and release habits that keep a small team, or a team of agents, honest.
 
 First up: what 666 runs of my agent factory taught me.
