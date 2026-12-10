@@ -8,6 +8,7 @@ title = "Finn"
   displayName = "EN"
   isoCode = "en"
   rtl = false
+  logo = "img/logo.png"
   dateFormat = "2 January 2006"
   description = "Finn: senior backend engineer and tech lead. Distributed systems, FinTech, and AI agents that are safe to run."
   copyright = "© Finn"

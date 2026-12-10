@@ -8,6 +8,7 @@ title = "Finn"
   displayName = "中文"
   isoCode = "zh-cn"
   rtl = false
+  logo = "img/logo.png"
   dateFormat = "2006-01-02"
   description = "Finn：资深后端工程师、技术负责人。分布式系统、金融科技，以及能安全运行的 AI agent。"
   copyright = "© Finn"

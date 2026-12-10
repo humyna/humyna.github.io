@@ -1,0 +1,37 @@
+/* Site-specific styles on top of Blowfish. */
+
+/* Header: a clearer site name and a larger, easier-to-hit menu. */
+.main-menu > a.text-base {
+  font-size: 1.375rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+.main-menu .logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+}
+.main-menu nav {
+  column-gap: 1.75rem;
+}
+.main-menu nav .text-sm.font-medium {
+  font-size: 1.0625rem;
+}
+#search-button {
+  padding: 0.375rem 0.625rem;
+}
+
+/* Homepage intro under the profile. */
+.home-intro {
+  max-width: 40rem;
+  margin: 0.5rem auto 0;
+  font-size: 1.125rem;
+  line-height: 1.75;
+}
+.home-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 1.5rem 0 0.5rem;
+}
