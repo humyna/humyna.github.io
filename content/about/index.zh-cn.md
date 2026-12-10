@@ -1,6 +1,6 @@
 ---
 title: "Finn"
-description: "关于 Finn：资深后端工程师、技术负责人，做金融科技系统和 AI agent。"
+description: "关于 Finn：后端工程师、技术负责人，做金融科技系统和 AI agent。"
 showDate: false
 showReadingTime: false
 showWordCount: false
@@ -11,49 +11,25 @@ showPagination: false
 showComments: false
 ---
 
-{{< profile-card location="新加坡" role="资深后端工程师 / 技术负责人" focus="分布式系统 · 金融科技 · AI Agent" status="正在看新机会" >}}
+{{< profile-card location="新加坡" role="资深后端工程师 / 技术负责人" focus="金融科技系统 · AI Agent" status="正在看新机会" >}}
 
-你好，我是 Finn。我是一名资深 Java 后端工程师和技术负责人，工作 15 年以上，其中 12 年以上在金融科技行业。职业生涯的大部分时间，我都在做「数字不能错」的系统：资金撮合、支付、佣金计算，以及围绕它们的权限控制和审计记录。
+我是 Finn。我做的后端系统，算错一个数就是真金白银的损失：资金撮合、支付、佣金，还有让监管能签字放行的权限控制和审计记录。
 
-最近我在把 AI agent 用到实际工作里，而且用得很谨慎。我把上一家公司第一个上线的 AI 应用从调研一路做到生产。现在我自己搭了一个多 agent 的「工厂」，由 agent 规划、写代码、测试、互相评审，人来批准合并。我最在意的是让 agent 在生产环境里值得信任的那些部分：隔离、审计日志和硬性的花费上限。
+最近我在琢磨，怎样让 AI agent 承担真实的工程工作，又不降低这条标准。我带着一小队 agent 规划、写代码、测试和评审，每一次合并都要我点头。我的大部分精力花在它们周围的东西上：隔离的运行环境、审计日志、硬性的花费上限，以及如实记下哪里失败了。
 
-## 经历
+我最早做全国性电信运营商的业务支撑系统，后来转到金融科技，带后端团队做财富管理、借贷和资金撮合。我从零搭建的资金撮合引擎，累计撮合超过 900 亿元，把撮合时间从一天缩短到几秒，没有错配过一笔资金。我把核心系统从 Oracle 迁到分库分表的 MySQL，35 个依赖系统全部切换，数据零丢失；也在业务照常发布的同时，把架构从单体演进到 Dubbo，再到 Spring Cloud。
 
-### 金融科技：国内一家大型金融科技集团（12 年以上）
+我的很多工作落在工程和合规的交界处。我搭的统一权限服务，让 6 个后台系统通过了 SOX 404 和等保三级审计。服务 1000 多名理财师的佣金引擎，和老系统并行跑了 3 个周期，每一处差异都查清楚了才切换。公司一场直播发布会前，我的团队把吞吐量提升了一倍以上，峰值 CPU 从 70% 降到 5% 以下。
 
-资深后端工程师、技术负责人、团队负责人（团队 5–10 人），覆盖财富管理、借贷和资金撮合业务。
+我还主导了上一家公司第一个上线的 AI 应用：给理财师用的智能助手，一个入口承载 20 多个业务场景，流式返回答案，对话记录可审计，并用 RAG 接入内部知识。大部分代码是我自己写的。
 
-- **资金撮合引擎。**从零搭建，累计撮合超过 900 亿元人民币，撮合耗时从一天缩短到几秒，资金零错配。
-- **数据库迁移。**主导核心系统从 Oracle 迁到分库分表的 MySQL，35 个依赖系统全部切换，数据零丢失。
-- **架构演进。**主导两次渐进式重构（单体 → Dubbo → Spring Cloud），期间业务发布没有停。
-- **为审计而建的权限系统。**搭建统一 RBAC 服务，接入 6 个后台系统，之后全部通过 SOX 404 和等保三级审计。
-- **API 网关和高可用。**为一条财富业务线搭建 API 网关，零停机迁移 3 个 App；在一次大型直播发布会上，吞吐量提升一倍以上，峰值 CPU 从 70% 降到 5% 以下。
-- **规则引擎。**设计带版本管理的佣金引擎（LiteFlow + Groovy），服务 1000 多名理财师；与老系统并行跑了 3 个周期，确认没有任何无法解释的差异后才切换。
-- **第一个生产环境 AI 应用。**基于 Spring Boot 和 LangChain4j 为理财师打造智能助手：一个入口承载 20 多个业务场景，流式返回，对话记录持久化、可审计，并配有 RAG 知识库。
+这个博客写用 AI agent 做真实软件、后端架构，以及让两者都靠得住的做法。我正在做的东西在[项目]({{< relref "/projects" >}})页，以前写的 Java 文章在[归档](/zh-cn/categories/archive/)里。
 
-### 电信软件（3 年以上）
-
-为一家全国性电信运营商做业务支撑系统（BSS）的 Java 工程师：负责需求、设计、开发和现场部署，其中包括面向省级分公司的统一配置平台。
-
-## 现在在做什么
-
-- **agent 工厂。**协调、构建、QA、评审、合规几个 agent 按任务队列协作，由人来批准合并。六天里跑了 666 次，覆盖 46 个任务。
-- **JD2CV。**按岗位描述定制简历的网页应用，用这个工厂五天做出来。
-
-详见[项目]({{< relref "/projects" >}})页。
+我毕业于哈尔滨工程大学计算机专业。
 
 ## 技术栈
 
-- **后端：**Java（JVM 调优、并发）、Spring Boot、Spring Cloud、Dubbo、MyBatis、Groovy、LiteFlow
+- **后端：**Java、Spring Boot、Spring Cloud、Dubbo、MyBatis、Groovy、LiteFlow
 - **数据与消息：**MySQL（ShardingSphere 分库分表）、Oracle、Redis、Kafka、RocketMQ
-- **稳定性：**API 网关、限流降级、SkyWalking、Arthas、JProfiler
-- **AI 与 agent：**LangChain4j、RAG（Weaviate、Dify）、Claude Code、多 agent 工作流
-- **基础设施：**Docker、Kubernetes、Jenkins、GitHub Actions、Linux
-
-## 教育背景
-
-哈尔滨工程大学，计算机科学与技术，工学学士。
-
-## 关于这个博客
-
-这里写怎样做出值得信任的 AI agent、后端架构，以及用 agent 交付软件的过程中学到的东西。
+- **生产运维：**SkyWalking、Arthas、JProfiler、Docker、Kubernetes、Jenkins、GitHub Actions
+- **AI：**LangChain4j、RAG（Weaviate、Dify）、Claude Code、多 agent 工作流

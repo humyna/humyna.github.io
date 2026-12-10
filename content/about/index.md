@@ -1,6 +1,6 @@
 ---
 title: "Finn"
-description: "About Finn: senior backend engineer and tech lead working on FinTech systems and AI agents."
+description: "About Finn: backend engineer and tech lead working on FinTech systems and AI agents."
 showDate: false
 showReadingTime: false
 showWordCount: false
@@ -11,49 +11,25 @@ showPagination: false
 showComments: false
 ---
 
-{{< profile-card location="Singapore" role="Senior Backend Engineer & Tech Lead" focus="Distributed systems · FinTech · AI agents" status="Open to new roles" >}}
+{{< profile-card location="Singapore" role="Senior backend engineer & tech lead" focus="FinTech systems · AI agents" status="Open to new roles" >}}
 
-Hi, I'm Finn. I'm a senior Java backend engineer and tech lead with 15+ years of experience, 12+ of them in FinTech. Most of my career has been spent on systems where a wrong number is not an option: fund matching, payments, commissions, and the access control and audit trails around them.
+I'm Finn. I build backend systems where a wrong number costs real money: fund matching, payments, commissions, and the access controls and audit trails that let a regulator sign off on them.
 
-Lately I've been putting AI agents to work, carefully. I took my previous company's first production AI application from research to launch. On my own, I now run a small multi-agent "factory" that plans, writes, tests and reviews code under human approval. What I care about most are the parts that make agents trustworthy in production: isolation, audit logs and hard spending limits.
+These days I'm working out how to put AI agents on real engineering work without lowering that bar. I run a small crew of agents that plan, write, test and review code, and nothing merges until I approve it. Most of my effort goes into what surrounds them: isolated runtimes, audit logs, hard spending limits, and an honest record of what fails.
 
-## Experience
+I started out on support systems for a national telecom carrier, then moved into FinTech, where I led backend teams across wealth management, lending and fund matching. I built a fund-matching engine from scratch that has matched more than RMB 90 billion. It cut matching from a day to seconds without a single misallocated fund. I moved the core systems from Oracle to sharded MySQL, switching over 35 dependent systems with no data lost, and took the architecture from a monolith to Dubbo to Spring Cloud while releases kept shipping.
 
-### FinTech: a large Chinese FinTech group (12+ years)
+Much of my work has sat where engineering meets compliance. A central access-control service I built let six back-office systems pass SOX 404 and China's MLPS Level 3 audits. A commission engine for more than 1,000 financial advisors ran next to the old system for three cycles, and we switched only when every difference had an explanation. For a live-streamed company launch, my team more than doubled throughput and brought peak CPU down from 70% to under 5%.
 
-Senior backend engineer, tech lead and team lead (teams of 5–10) across wealth management, lending and fund matching.
+I also led my last company's first AI application in production: an assistant for financial advisors that put more than 20 business scenarios behind one entry point, with streamed answers, conversation history you can audit, and RAG over internal knowledge. I wrote most of its code myself.
 
-- **Fund-matching engine.** Built it from scratch. It matched more than RMB 90 billion and cut matching time from a day to seconds, with zero mismatched funds.
-- **Database migration.** Led the move of the core systems from Oracle to sharded MySQL, switching over all 35 dependent systems with zero data loss.
-- **Architecture evolution.** Led two incremental re-architectures (monolith → Dubbo → Spring Cloud) without pausing business releases.
-- **Access control for audits.** Built a centralized RBAC service for 6 back-office systems, all of which then passed SOX 404 and China's MLPS Level 3 audits.
-- **API gateway and high availability.** Built the API gateway for a wealth business line and moved 3 apps onto it with zero downtime. For a major live-streamed launch, more than doubled throughput and cut peak CPU from 70% to under 5%.
-- **Rules engine.** Designed a versioned commission engine (LiteFlow + Groovy) for 1,000+ financial advisors. Ran it in parallel with the legacy system for 3 cycles and cut over only when there were zero unexplained discrepancies.
-- **First production AI application.** Built an assistant for financial advisors on Spring Boot and LangChain4j: 20+ business scenarios behind one entry point, streamed responses, durable and auditable conversation history, and RAG knowledge bases.
+On this blog I write about running AI agents on real software, backend architecture, and the habits that keep both trustworthy. What I'm building now is on the [Projects]({{< relref "/projects" >}}) page, and older Java posts are in the [archive](/categories/archive/).
 
-### Telecom software (3+ years)
-
-Java engineer on business support systems (BSS) for a national telecom carrier: requirements, design, development and on-site deployment, including a unified configuration platform for regional branches.
-
-## What I'm building now
-
-- **An agent factory.** Coordinator, builder, QA, reviewer and compliance agents work through a task queue, and a human approves what merges. Over six days it ran 666 times across 46 tasks.
-- **JD2CV.** A web app that tailors a resume to a job description, built in five days with the factory.
-
-More on the [Projects]({{< relref "/projects" >}}) page.
+I studied computer science at Harbin Engineering University.
 
 ## Technologies
 
-- **Backend:** Java (JVM tuning, concurrency), Spring Boot, Spring Cloud, Dubbo, MyBatis, Groovy, LiteFlow
-- **Data & messaging:** MySQL (sharding with ShardingSphere), Oracle, Redis, Kafka, RocketMQ
-- **Reliability:** API gateways, rate limiting and degradation, SkyWalking, Arthas, JProfiler
-- **AI & agents:** LangChain4j, RAG (Weaviate, Dify), Claude Code, multi-agent workflows
-- **Infrastructure:** Docker, Kubernetes, Jenkins, GitHub Actions, Linux
-
-## Education
-
-B.Eng. in Computer Science and Technology, Harbin Engineering University.
-
-## This blog
-
-I write about building AI agents you can trust, backend architecture, and what I learn shipping software with agents.
+- **Backend:** Java, Spring Boot, Spring Cloud, Dubbo, MyBatis, Groovy, LiteFlow
+- **Data and messaging:** MySQL with ShardingSphere, Oracle, Redis, Kafka, RocketMQ
+- **Production:** SkyWalking, Arthas, JProfiler, Docker, Kubernetes, Jenkins, GitHub Actions
+- **AI:** LangChain4j, RAG with Weaviate and Dify, Claude Code, multi-agent workflows
