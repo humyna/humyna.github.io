@@ -1,5 +1,5 @@
 ---
-title: "Finn"
+title: "关于我"
 description: "关于 Finn：后端工程师、技术负责人，做金融科技系统和 AI agent。"
 showDate: false
 showReadingTime: false

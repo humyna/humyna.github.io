@@ -1,5 +1,5 @@
 ---
-title: "Finn"
+title: "About me"
 description: "About Finn: backend engineer and tech lead working on FinTech systems and AI agents."
 showDate: false
 showReadingTime: false
