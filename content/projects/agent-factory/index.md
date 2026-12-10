@@ -11,7 +11,7 @@ showAuthor: false
 
 ## What it is
 
-Five agent roles (coordinator, builder, QA, reviewer and compliance) pick up tasks from a queue, open pull requests and check each other's work. A human approves what merges.
+Five agent roles (coordinator, builder, QA, reviewer and compliance) pick up tasks from a queue, open pull requests and check each other's work. A change merges on its own only if it passes every automatic gate; everything else waits for my approval.
 
 ## Six days of data (26 Nov – 1 Dec 2026)
 
