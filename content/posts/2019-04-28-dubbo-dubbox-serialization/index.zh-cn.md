@@ -6,7 +6,7 @@ categories: ["Archive"]
 tags: ["Dubbo", "Spring Boot", "Java"]
 ---
 
-> **2026 年注：**本文写于 2019 年。Dubbo 后来已移交 Apache 基金会并持续演进，Dubbox 也早已不再更新，文中做法只适用于当时的版本组合。
+> **2026 年注**：本文写于 2019 年。Dubbo 后来已移交 Apache 基金会并持续演进，Dubbox 也早已不再更新，文中做法只适用于当时的版本组合。
 
 本文主要解决 Spring Boot 项目引入 Dubbo 官方提供的 starter 暴露服务、被 Dubbox 客户端调用时出现序列化不兼容的问题。项目已开源：[spring-boot-starter-dubbox](https://github.com/humyna/spring-boot-starter-dubbox)。
 

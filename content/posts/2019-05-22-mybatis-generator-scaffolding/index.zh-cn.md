@@ -6,7 +6,7 @@ categories: ["Archive"]
 tags: ["MyBatis", "MySQL", "Oracle", "Open Source"]
 ---
 
-> **2026 年注：**本文写于 2019 年，脚手架基于当时的 MyBatis Generator 版本。
+> **2026 年注**：本文写于 2019 年，脚手架基于当时的 MyBatis Generator 版本。
 
 ## 背景
 
