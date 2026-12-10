@@ -1,0 +1,23 @@
+disabled = false
+locale = "en"
+label = "English"
+weight = 1
+title = "Finn"
+
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Finn: senior backend engineer and tech lead. Distributed systems, FinTech, and AI agents that are safe to run."
+  copyright = "© Finn"
+
+[params.author]
+  name = "Finn"
+  image = "img/avatar.png"
+  imageQuality = 90
+  headline = "Senior Backend Engineer · FinTech · AI Agents"
+  bio = "Building distributed systems where accuracy and auditability matter, and AI agents that are safe to run."
+  links = [
+    { github = "https://github.com/humyna" },
+  ]
