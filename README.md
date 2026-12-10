@@ -25,6 +25,7 @@ scripts/new-post.sh my-post-slug "Post title" --zh     # plus a Chinese version
   It renders as a static card, without loading X's scripts.
 
 每篇文章是一个文件夹，图片放在同一个文件夹里；新文章默认是草稿，写好后删掉 `draft: true` 再提交。
+中文加粗时把标点放在星号外面：写 `**标题**：正文`，不要写 `**标题：**正文`，否则加粗不生效。
 
 ## Publish / 发布
 
