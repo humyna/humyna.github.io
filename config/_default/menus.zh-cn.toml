@@ -9,7 +9,7 @@
   weight = 20
 
 [[main]]
-  name = "关于"
+  name = "关于我"
   pageRef = "about"
   weight = 30
 
