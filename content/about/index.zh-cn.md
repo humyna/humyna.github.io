@@ -31,6 +31,6 @@ showComments: false
 
 ## 技术栈
 
-- 🤖 **AI 与 Agent 工程**：多 agent 协作（Claude Code）、RAG（LangChain4j、Dify、Weaviate）、Prompt 设计、沙箱隔离、审计与花费护栏、流式接口
-- 🏗 **后端与分布式系统**：Java、Spring Boot、Spring Cloud、Dubbo、MyBatis、MySQL（ShardingSphere 分库分表）、Oracle、Redis、Kafka、RocketMQ、JVM 与高并发调优
-- 🛡 **安全、合规与基础设施**：RBAC 统一权限、全链路审计、SOX 404 与等保三级合规、Docker、Kubernetes、Jenkins CI/CD、SkyWalking、Arthas
+- **AI 与 Agent 工程**：多 agent 协作（Claude Code）、RAG（LangChain4j、Dify、Weaviate）、Prompt 设计、沙箱隔离、审计与花费护栏、流式接口
+- **后端与分布式系统**：Java、Spring Boot、Spring Cloud、Dubbo、MyBatis、MySQL（ShardingSphere 分库分表）、Oracle、Redis、Kafka、RocketMQ、JVM 与高并发调优
+- **安全、合规与基础设施**：RBAC 统一权限、全链路审计、SOX 404 与等保三级合规、Docker、Kubernetes、Jenkins CI/CD、SkyWalking、Arthas

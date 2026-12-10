@@ -31,6 +31,6 @@ On this blog I write about three things: getting AI agents to ship production so
 
 ## Technologies
 
-- 🤖 **AI & agent engineering:** multi-agent workflows (Claude Code), RAG (LangChain4j, Dify, Weaviate), prompt design, sandbox isolation, audit and spend guardrails, streaming APIs
-- 🏗 **Backend & distributed systems:** Java, Spring Boot, Spring Cloud, Dubbo, MyBatis, MySQL (sharding with ShardingSphere), Oracle, Redis, Kafka, RocketMQ, JVM and high-concurrency tuning
-- 🛡 **Security, compliance & infrastructure:** RBAC, end-to-end audit trails, SOX 404 and MLPS Level 3 compliance, Docker, Kubernetes, Jenkins CI/CD, SkyWalking, Arthas
+- **AI & agent engineering:** multi-agent workflows (Claude Code), RAG (LangChain4j, Dify, Weaviate), prompt design, sandbox isolation, audit and spend guardrails, streaming APIs
+- **Backend & distributed systems:** Java, Spring Boot, Spring Cloud, Dubbo, MyBatis, MySQL (sharding with ShardingSphere), Oracle, Redis, Kafka, RocketMQ, JVM and high-concurrency tuning
+- **Security, compliance & infrastructure:** RBAC, end-to-end audit trails, SOX 404 and MLPS Level 3 compliance, Docker, Kubernetes, Jenkins CI/CD, SkyWalking, Arthas
