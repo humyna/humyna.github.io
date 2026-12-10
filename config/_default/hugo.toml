@@ -11,6 +11,14 @@ buildDrafts = false
 buildFuture = false
 enableEmoji = true
 
+# Embedded X posts ({{< x user="..." id="..." >}}): static, no X JavaScript,
+# and X is asked not to use the embed for personalised ads.
+[privacy]
+  [privacy.x]
+    disable = false
+    enableDNT = true
+    simple = true
+
 [pagination]
   pagerSize = 20
 

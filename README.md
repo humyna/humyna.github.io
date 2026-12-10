@@ -21,6 +21,8 @@ scripts/new-post.sh my-post-slug "Post title" --zh     # plus a Chinese version
 - Code and config files: fenced code blocks with a language, such as `java`, `yaml` or `bash`.
 - Categories: `AI Agents`, `Backend`, `Engineering Practice`, `Notes`, `Archive`. Tags are free-form.
 - New posts start as `draft: true`. Remove that line when the post is ready.
+- Embed an X post: `{{< x user="RealHumyna" id="1234567890" >}}` (both values come from the post URL).
+  It renders as a static card, without loading X's scripts.
 
 每篇文章是一个文件夹，图片放在同一个文件夹里；新文章默认是草稿，写好后删掉 `draft: true` 再提交。
 
