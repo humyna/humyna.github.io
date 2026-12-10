@@ -1,17 +1,17 @@
 ---
 title: "Hello again"
 date: 2026-12-10
-summary: "This blog is back, rebuilt from scratch. Here's what I'll write about."
+summary: "I've rebuilt this blog from scratch. Here's what I plan to write about."
 categories: ["Notes"]
 tags: ["meta"]
 ---
 
-This blog started in 2014 and went quiet in 2019. I've rebuilt it from scratch, with a cleaner design and a narrower focus.
+I started this blog in 2014 and stopped writing in 2019. I've rebuilt it from scratch, with a simpler design and a narrower focus.
 
-Here's what you'll find:
+Most of what I write next will be notes from coding with AI agents. Over the past few weeks I've had a handful of agents split up the work of writing code, running tests and reviewing each other, across several hundred runs. I'll write up which jobs I can safely hand them, where they go wrong, and the numbers behind both.
 
-- **AI agents in practice.** Running multi-agent workflows on real code, with real numbers, including what didn't work.
-- **Backend architecture.** Lessons from FinTech systems, where accuracy and auditability are non-negotiable.
-- **Engineering practice.** The guardrails, reviews and release habits that keep a small team, or a team of agents, honest.
+The other part is keeping those agents in check: isolated runtimes, spending caps, audit logs, and rules for which changes may merge without me. I'll cover how I set those rules and what they have caught.
 
-First up: what 666 runs of my agent factory taught me.
+Backend work is still my home ground. Much of what I learned building fund matching, data migrations, access control and audit carries over to managing agents, so that will show up here too.
+
+A couple of older posts that still hold up are in the archive.
