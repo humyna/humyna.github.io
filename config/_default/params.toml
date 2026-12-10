@@ -102,7 +102,7 @@ forgejoDefaultServer = "https://codeberg.org"
   showReadingTime = true
   showReadingProgress = false
   showTableOfContents = true
-  showComments = false # turn on after giscus is configured below
+  showComments = true
   # showRelatedContent = false
   # relatedContentLimit = 3
   showTaxonomies = true # Enable the display of taxonomies for the related article.
@@ -222,6 +222,6 @@ forgejoDefaultServer = "https://codeberg.org"
 # article.showComments = true above. Comments stay off while either is empty.
 [giscus]
   repo = "humyna/humyna.github.io"
-  repoId = ""
+  repoId = "R_kgDOWOA_ew"
   category = "Announcements"
-  categoryId = ""
+  categoryId = "DIC_kwDOWOA_e84DNH0O"
