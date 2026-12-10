@@ -7,3 +7,6 @@
 .idea/
 .vscode/
 node_modules/
+
+# Old posts copied in for migration. Never committed.
+/_import/
