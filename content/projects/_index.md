@@ -9,4 +9,4 @@ cascade:
   showComments: false
 ---
 
-Personal projects I'm building on my own. Links go live as each project is released.
+Open-source projects from my backend work. New projects will be added here as they are released.
