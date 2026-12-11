@@ -1,5 +1,6 @@
 ---
 title: "JobCrew"
+draft: true
 summary: "本地运行的多 agent 求职流水线：分析岗位描述、定制简历、逐条核实，在发出任何东西之前停下来等人批准。"
 weight: 30
 tags: ["AI Agents", "Engineering Practice"]

@@ -1,5 +1,6 @@
 ---
 title: "Agent 工厂"
+draft: true
 summary: "一条多 agent 流水线：规划、写代码、测试、评审，由人批准合并。666 次运行的真实数据，包括没做成的部分。"
 weight: 20
 tags: ["AI Agents", "Claude Code", "Engineering Practice"]

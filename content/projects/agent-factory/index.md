@@ -1,5 +1,6 @@
 ---
 title: "Agent Factory"
+draft: true
 summary: "A multi-agent pipeline that plans, writes, tests and reviews code under human approval. 666 runs of real data, including what didn't work."
 weight: 20
 tags: ["AI Agents", "Claude Code", "Engineering Practice"]

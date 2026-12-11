@@ -1,5 +1,6 @@
 ---
 title: "JD2CV"
+draft: true
 summary: "A web app that tailors a resume to a specific job description. Built in five days by my agent factory; I set the design and reviewed every change."
 weight: 10
 tags: ["React", "AI Agents", "Product"]

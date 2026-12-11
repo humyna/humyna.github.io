@@ -1,5 +1,6 @@
 ---
 title: "JobCrew"
+draft: true
 summary: "A local multi-agent job-search pipeline: analyse a job description, tailor the resume, verify every claim, and stop for human approval before anything is sent."
 weight: 30
 tags: ["AI Agents", "Engineering Practice"]
