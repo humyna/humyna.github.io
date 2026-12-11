@@ -1,6 +1,6 @@
 # tec.zoio.info
 
-Source for my personal site: a portfolio, and a blog about backend architecture and engineering with AI agents.
+Source for my personal site: a portfolio, and a blog about backend engineering and building with AI agents.
 
 **Live site:** https://tec.zoio.info · [中文版](https://tec.zoio.info/zh-cn/)
 
